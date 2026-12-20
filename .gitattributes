@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+experiments/handwriting/prompt.txt -text
+experiments/transfer/*.json -text
+experiments/initial/*.json text eol=lf

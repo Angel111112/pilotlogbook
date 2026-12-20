@@ -1,0 +1,18 @@
+{
+  "fields": [
+    "date",
+    "tail",
+    "from",
+    "to",
+    "total",
+    "pic",
+    "night",
+    "landings"
+  ],
+  "grid": "auto",
+  "flight_rows": 12,
+  "header_rows": 1,
+  "total_rows": 1,
+  "date_format": "ymd",
+  "time_format": "decimal"
+}

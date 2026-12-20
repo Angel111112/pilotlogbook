@@ -1,0 +1,2882 @@
+{
+  "p01.01": {
+    "date": "2023-01-01",
+    "tail": "N101EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 54,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p01.02": {
+    "date": "2023-01-02",
+    "tail": "N101EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 150,
+    "pic": 150,
+    "night": null,
+    "landings": 1
+  },
+  "p01.03": {
+    "date": "2023-01-03",
+    "tail": "N101EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 2
+  },
+  "p01.04": {
+    "date": "2023-01-04",
+    "tail": "N101EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 180,
+    "pic": 180,
+    "night": 18,
+    "landings": 3
+  },
+  "p01.05": {
+    "date": "2023-01-05",
+    "tail": "N101EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 180,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p01.06": {
+    "date": "2023-01-06",
+    "tail": "N101EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 1
+  },
+  "p01.07": {
+    "date": "2023-01-07",
+    "tail": "N101EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 30,
+    "pic": 30,
+    "night": 18,
+    "landings": 2
+  },
+  "p01.08": {
+    "date": "2023-01-08",
+    "tail": "N101EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 84,
+    "pic": 84,
+    "night": null,
+    "landings": 3
+  },
+  "p01.09": {
+    "date": "2023-01-09",
+    "tail": "N101EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 96,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p01.10": {
+    "date": "2023-01-10",
+    "tail": "N101EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 216,
+    "pic": 216,
+    "night": 18,
+    "landings": 1
+  },
+  "p01.11": {
+    "date": "2023-01-11",
+    "tail": "N101EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 150,
+    "pic": 150,
+    "night": null,
+    "landings": 2
+  },
+  "p01.12": {
+    "date": "2023-01-12",
+    "tail": "N101EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 156,
+    "pic": 156,
+    "night": null,
+    "landings": 3
+  },
+  "p02.01": {
+    "date": "2023-01-13",
+    "tail": "N102EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 222,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p02.02": {
+    "date": "2023-01-14",
+    "tail": "N102EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 42,
+    "pic": 42,
+    "night": null,
+    "landings": 1
+  },
+  "p02.03": {
+    "date": "2023-01-15",
+    "tail": "N102EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 156,
+    "pic": 156,
+    "night": null,
+    "landings": 2
+  },
+  "p02.04": {
+    "date": "2023-01-16",
+    "tail": "N102EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 3
+  },
+  "p02.05": {
+    "date": "2023-01-17",
+    "tail": "N102EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 108,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p02.06": {
+    "date": "2023-01-18",
+    "tail": "N102EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 114,
+    "pic": 114,
+    "night": null,
+    "landings": 1
+  },
+  "p02.07": {
+    "date": "2023-01-19",
+    "tail": "N102EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 78,
+    "pic": 78,
+    "night": 18,
+    "landings": 2
+  },
+  "p02.08": {
+    "date": "2023-01-20",
+    "tail": "N102EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 114,
+    "pic": 114,
+    "night": null,
+    "landings": 3
+  },
+  "p02.09": {
+    "date": "2023-01-21",
+    "tail": "N102EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 132,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p02.10": {
+    "date": "2023-01-22",
+    "tail": "N102EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 84,
+    "pic": 84,
+    "night": 18,
+    "landings": 1
+  },
+  "p02.11": {
+    "date": "2023-01-23",
+    "tail": "N102EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 60,
+    "pic": 60,
+    "night": null,
+    "landings": 2
+  },
+  "p02.12": {
+    "date": "2023-01-24",
+    "tail": "N102EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 3
+  },
+  "p03.01": {
+    "date": "2023-01-25",
+    "tail": "N103EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 66,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p03.02": {
+    "date": "2023-01-26",
+    "tail": "N103EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 72,
+    "pic": 72,
+    "night": null,
+    "landings": 1
+  },
+  "p03.03": {
+    "date": "2023-01-27",
+    "tail": "N103EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 204,
+    "pic": 204,
+    "night": null,
+    "landings": 2
+  },
+  "p03.04": {
+    "date": "2023-01-28",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 90,
+    "pic": 90,
+    "night": 18,
+    "landings": 3
+  },
+  "p03.05": {
+    "date": "2023-01-29",
+    "tail": "N103EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 180,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p03.06": {
+    "date": "2023-01-30",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 72,
+    "pic": 72,
+    "night": null,
+    "landings": 1
+  },
+  "p03.07": {
+    "date": "2023-01-31",
+    "tail": "N103EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 132,
+    "pic": 132,
+    "night": 18,
+    "landings": 2
+  },
+  "p03.08": {
+    "date": "2023-02-01",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 162,
+    "pic": 162,
+    "night": null,
+    "landings": 3
+  },
+  "p03.09": {
+    "date": "2023-02-02",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 168,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p03.10": {
+    "date": "2023-02-03",
+    "tail": "N103EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 144,
+    "pic": 144,
+    "night": 18,
+    "landings": 1
+  },
+  "p03.11": {
+    "date": "2023-02-04",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 180,
+    "pic": 180,
+    "night": null,
+    "landings": 2
+  },
+  "p03.12": {
+    "date": "2023-02-05",
+    "tail": "N103EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 150,
+    "pic": 150,
+    "night": null,
+    "landings": 3
+  },
+  "p04.01": {
+    "date": "2023-02-06",
+    "tail": "N104EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 48,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p04.02": {
+    "date": "2023-02-07",
+    "tail": "N104EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 1
+  },
+  "p04.03": {
+    "date": "2023-02-08",
+    "tail": "N104EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 42,
+    "pic": 42,
+    "night": null,
+    "landings": 2
+  },
+  "p04.04": {
+    "date": "2023-02-09",
+    "tail": "N104EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 36,
+    "pic": 36,
+    "night": 18,
+    "landings": 3
+  },
+  "p04.05": {
+    "date": "2023-02-10",
+    "tail": "N104EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 150,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p04.06": {
+    "date": "2023-02-11",
+    "tail": "N104EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 1
+  },
+  "p04.07": {
+    "date": "2023-02-12",
+    "tail": "N104EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 144,
+    "pic": 144,
+    "night": 18,
+    "landings": 2
+  },
+  "p04.08": {
+    "date": "2023-02-13",
+    "tail": "N104EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 114,
+    "pic": 114,
+    "night": null,
+    "landings": 3
+  },
+  "p04.09": {
+    "date": "2023-02-14",
+    "tail": "N104EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 168,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p04.10": {
+    "date": "2023-02-15",
+    "tail": "N104EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 144,
+    "pic": 144,
+    "night": 18,
+    "landings": 1
+  },
+  "p04.11": {
+    "date": "2023-02-16",
+    "tail": "N104EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 2
+  },
+  "p04.12": {
+    "date": "2023-02-17",
+    "tail": "N104EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 3
+  },
+  "p05.01": {
+    "date": "2023-02-18",
+    "tail": "N105EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 36,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p05.02": {
+    "date": "2023-02-19",
+    "tail": "N105EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 132,
+    "pic": 132,
+    "night": null,
+    "landings": 1
+  },
+  "p05.03": {
+    "date": "2023-02-20",
+    "tail": "N105EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 2
+  },
+  "p05.04": {
+    "date": "2023-02-21",
+    "tail": "N105EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 3
+  },
+  "p05.05": {
+    "date": "2023-02-22",
+    "tail": "N105EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 144,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p05.06": {
+    "date": "2023-02-23",
+    "tail": "N105EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 1
+  },
+  "p05.07": {
+    "date": "2023-02-24",
+    "tail": "N105EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 198,
+    "pic": 198,
+    "night": 18,
+    "landings": 2
+  },
+  "p05.08": {
+    "date": "2023-02-25",
+    "tail": "N105EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 54,
+    "pic": 54,
+    "night": null,
+    "landings": 3
+  },
+  "p05.09": {
+    "date": "2023-02-26",
+    "tail": "N105EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 66,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p05.10": {
+    "date": "2023-02-27",
+    "tail": "N105EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 42,
+    "pic": 42,
+    "night": 18,
+    "landings": 1
+  },
+  "p05.11": {
+    "date": "2023-02-28",
+    "tail": "N105EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 2
+  },
+  "p05.12": {
+    "date": "2023-03-01",
+    "tail": "N105EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p06.01": {
+    "date": "2023-03-02",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 114,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p06.02": {
+    "date": "2023-03-03",
+    "tail": "N106EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 1
+  },
+  "p06.03": {
+    "date": "2023-03-04",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 198,
+    "pic": 198,
+    "night": null,
+    "landings": 2
+  },
+  "p06.04": {
+    "date": "2023-03-05",
+    "tail": "N106EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 126,
+    "pic": 126,
+    "night": 18,
+    "landings": 3
+  },
+  "p06.05": {
+    "date": "2023-03-06",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 30,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p06.06": {
+    "date": "2023-03-07",
+    "tail": "N106EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 30,
+    "pic": 30,
+    "night": null,
+    "landings": 1
+  },
+  "p06.07": {
+    "date": "2023-03-08",
+    "tail": "N106EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 72,
+    "pic": 72,
+    "night": 18,
+    "landings": 2
+  },
+  "p06.08": {
+    "date": "2023-03-09",
+    "tail": "N106EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 144,
+    "pic": 144,
+    "night": null,
+    "landings": 3
+  },
+  "p06.09": {
+    "date": "2023-03-10",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 54,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p06.10": {
+    "date": "2023-03-11",
+    "tail": "N106EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 222,
+    "pic": 222,
+    "night": 18,
+    "landings": 1
+  },
+  "p06.11": {
+    "date": "2023-03-12",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 2
+  },
+  "p06.12": {
+    "date": "2023-03-13",
+    "tail": "N106EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 3
+  },
+  "p07.01": {
+    "date": "2023-03-14",
+    "tail": "N107EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 78,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p07.02": {
+    "date": "2023-03-15",
+    "tail": "N107EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 1
+  },
+  "p07.03": {
+    "date": "2023-03-16",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 2
+  },
+  "p07.04": {
+    "date": "2023-03-17",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 144,
+    "pic": 144,
+    "night": 18,
+    "landings": 3
+  },
+  "p07.05": {
+    "date": "2023-03-18",
+    "tail": "N107EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 132,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p07.06": {
+    "date": "2023-03-19",
+    "tail": "N107EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 1
+  },
+  "p07.07": {
+    "date": "2023-03-20",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 150,
+    "pic": 150,
+    "night": 18,
+    "landings": 2
+  },
+  "p07.08": {
+    "date": "2023-03-21",
+    "tail": "N107EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 3
+  },
+  "p07.09": {
+    "date": "2023-03-22",
+    "tail": "N107EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 60,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p07.10": {
+    "date": "2023-03-23",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 42,
+    "pic": 42,
+    "night": 18,
+    "landings": 1
+  },
+  "p07.11": {
+    "date": "2023-03-24",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 2
+  },
+  "p07.12": {
+    "date": "2023-03-25",
+    "tail": "N107EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 3
+  },
+  "p08.01": {
+    "date": "2023-03-26",
+    "tail": "N108EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 192,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p08.02": {
+    "date": "2023-03-27",
+    "tail": "N108EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 90,
+    "pic": 90,
+    "night": null,
+    "landings": 1
+  },
+  "p08.03": {
+    "date": "2023-03-28",
+    "tail": "N108EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 42,
+    "pic": 42,
+    "night": null,
+    "landings": 2
+  },
+  "p08.04": {
+    "date": "2023-03-29",
+    "tail": "N108EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": 18,
+    "landings": 3
+  },
+  "p08.05": {
+    "date": "2023-03-30",
+    "tail": "N108EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 48,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p08.06": {
+    "date": "2023-03-31",
+    "tail": "N108EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 186,
+    "pic": 186,
+    "night": null,
+    "landings": 1
+  },
+  "p08.07": {
+    "date": "2023-04-01",
+    "tail": "N108EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 150,
+    "pic": 150,
+    "night": 18,
+    "landings": 2
+  },
+  "p08.08": {
+    "date": "2023-04-02",
+    "tail": "N108EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 72,
+    "pic": 72,
+    "night": null,
+    "landings": 3
+  },
+  "p08.09": {
+    "date": "2023-04-03",
+    "tail": "N108EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 180,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p08.10": {
+    "date": "2023-04-04",
+    "tail": "N108EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 156,
+    "pic": 156,
+    "night": 18,
+    "landings": 1
+  },
+  "p08.11": {
+    "date": "2023-04-05",
+    "tail": "N108EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 48,
+    "pic": 48,
+    "night": null,
+    "landings": 2
+  },
+  "p08.12": {
+    "date": "2023-04-06",
+    "tail": "N108EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p09.01": {
+    "date": "2023-04-07",
+    "tail": "N109EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p09.02": {
+    "date": "2023-04-08",
+    "tail": "N109EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 108,
+    "pic": 108,
+    "night": null,
+    "landings": 1
+  },
+  "p09.03": {
+    "date": "2023-04-09",
+    "tail": "N109EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 2
+  },
+  "p09.04": {
+    "date": "2023-04-10",
+    "tail": "N109EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 174,
+    "pic": 174,
+    "night": 18,
+    "landings": 3
+  },
+  "p09.05": {
+    "date": "2023-04-11",
+    "tail": "N109EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 90,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p09.06": {
+    "date": "2023-04-12",
+    "tail": "N109EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 96,
+    "pic": 96,
+    "night": null,
+    "landings": 1
+  },
+  "p09.07": {
+    "date": "2023-04-13",
+    "tail": "N109EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 90,
+    "pic": 90,
+    "night": 18,
+    "landings": 2
+  },
+  "p09.08": {
+    "date": "2023-04-14",
+    "tail": "N109EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 90,
+    "pic": 90,
+    "night": null,
+    "landings": 3
+  },
+  "p09.09": {
+    "date": "2023-04-15",
+    "tail": "N109EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 156,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p09.10": {
+    "date": "2023-04-16",
+    "tail": "N109EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 156,
+    "pic": 156,
+    "night": 18,
+    "landings": 1
+  },
+  "p09.11": {
+    "date": "2023-04-17",
+    "tail": "N109EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 2
+  },
+  "p09.12": {
+    "date": "2023-04-18",
+    "tail": "N109EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 102,
+    "pic": 102,
+    "night": null,
+    "landings": 3
+  },
+  "p10.01": {
+    "date": "2023-04-19",
+    "tail": "N110EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p10.02": {
+    "date": "2023-04-20",
+    "tail": "N110EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 1
+  },
+  "p10.03": {
+    "date": "2023-04-21",
+    "tail": "N110EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 132,
+    "pic": 132,
+    "night": null,
+    "landings": 2
+  },
+  "p10.04": {
+    "date": "2023-04-22",
+    "tail": "N110EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 30,
+    "pic": 30,
+    "night": 18,
+    "landings": 3
+  },
+  "p10.05": {
+    "date": "2023-04-23",
+    "tail": "N110EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 168,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p10.06": {
+    "date": "2023-04-24",
+    "tail": "N110EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 162,
+    "pic": 162,
+    "night": null,
+    "landings": 1
+  },
+  "p10.07": {
+    "date": "2023-04-25",
+    "tail": "N110EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 78,
+    "pic": 78,
+    "night": 18,
+    "landings": 2
+  },
+  "p10.08": {
+    "date": "2023-04-26",
+    "tail": "N110EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 3
+  },
+  "p10.09": {
+    "date": "2023-04-27",
+    "tail": "N110EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 174,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p10.10": {
+    "date": "2023-04-28",
+    "tail": "N110EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 192,
+    "pic": 192,
+    "night": 18,
+    "landings": 1
+  },
+  "p10.11": {
+    "date": "2023-04-29",
+    "tail": "N110EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 36,
+    "pic": 36,
+    "night": null,
+    "landings": 2
+  },
+  "p10.12": {
+    "date": "2023-04-30",
+    "tail": "N110EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 204,
+    "pic": 204,
+    "night": null,
+    "landings": 3
+  },
+  "p11.01": {
+    "date": "2023-05-01",
+    "tail": "N111EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p11.02": {
+    "date": "2023-05-02",
+    "tail": "N111EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 192,
+    "pic": 192,
+    "night": null,
+    "landings": 1
+  },
+  "p11.03": {
+    "date": "2023-05-03",
+    "tail": "N111EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 48,
+    "pic": 48,
+    "night": null,
+    "landings": 2
+  },
+  "p11.04": {
+    "date": "2023-05-04",
+    "tail": "N111EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 3
+  },
+  "p11.05": {
+    "date": "2023-05-05",
+    "tail": "N111EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 174,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p11.06": {
+    "date": "2023-05-06",
+    "tail": "N111EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 1
+  },
+  "p11.07": {
+    "date": "2023-05-07",
+    "tail": "N111EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 48,
+    "pic": 48,
+    "night": 18,
+    "landings": 2
+  },
+  "p11.08": {
+    "date": "2023-05-08",
+    "tail": "N111EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 162,
+    "pic": 162,
+    "night": null,
+    "landings": 3
+  },
+  "p11.09": {
+    "date": "2023-05-09",
+    "tail": "N111EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 216,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p11.10": {
+    "date": "2023-05-10",
+    "tail": "N111EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 144,
+    "pic": 144,
+    "night": 18,
+    "landings": 1
+  },
+  "p11.11": {
+    "date": "2023-05-11",
+    "tail": "N111EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 2
+  },
+  "p11.12": {
+    "date": "2023-05-12",
+    "tail": "N111EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 36,
+    "pic": 36,
+    "night": null,
+    "landings": 3
+  },
+  "p12.01": {
+    "date": "2023-05-13",
+    "tail": "N112EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p12.02": {
+    "date": "2023-05-14",
+    "tail": "N112EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 168,
+    "pic": 168,
+    "night": null,
+    "landings": 1
+  },
+  "p12.03": {
+    "date": "2023-05-15",
+    "tail": "N112EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 2
+  },
+  "p12.04": {
+    "date": "2023-05-16",
+    "tail": "N112EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 84,
+    "pic": 84,
+    "night": 18,
+    "landings": 3
+  },
+  "p12.05": {
+    "date": "2023-05-17",
+    "tail": "N112EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 180,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p12.06": {
+    "date": "2023-05-18",
+    "tail": "N112EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 156,
+    "pic": 156,
+    "night": null,
+    "landings": 1
+  },
+  "p12.07": {
+    "date": "2023-05-19",
+    "tail": "N112EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 2
+  },
+  "p12.08": {
+    "date": "2023-05-20",
+    "tail": "N112EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 120,
+    "pic": 120,
+    "night": null,
+    "landings": 3
+  },
+  "p12.09": {
+    "date": "2023-05-21",
+    "tail": "N112EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 114,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p12.10": {
+    "date": "2023-05-22",
+    "tail": "N112EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 168,
+    "pic": 168,
+    "night": 18,
+    "landings": 1
+  },
+  "p12.11": {
+    "date": "2023-05-23",
+    "tail": "N112EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 120,
+    "pic": 120,
+    "night": null,
+    "landings": 2
+  },
+  "p12.12": {
+    "date": "2023-05-24",
+    "tail": "N112EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 3
+  },
+  "p13.01": {
+    "date": "2023-05-25",
+    "tail": "N113EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p13.02": {
+    "date": "2023-05-26",
+    "tail": "N113EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 1
+  },
+  "p13.03": {
+    "date": "2023-05-27",
+    "tail": "N113EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 60,
+    "pic": 60,
+    "night": null,
+    "landings": 2
+  },
+  "p13.04": {
+    "date": "2023-05-28",
+    "tail": "N113EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 198,
+    "pic": 198,
+    "night": 18,
+    "landings": 3
+  },
+  "p13.05": {
+    "date": "2023-05-29",
+    "tail": "N113EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 108,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p13.06": {
+    "date": "2023-05-30",
+    "tail": "N113EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 168,
+    "pic": 168,
+    "night": null,
+    "landings": 1
+  },
+  "p13.07": {
+    "date": "2023-05-31",
+    "tail": "N113EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 120,
+    "pic": 120,
+    "night": 18,
+    "landings": 2
+  },
+  "p13.08": {
+    "date": "2023-06-01",
+    "tail": "N113EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 3
+  },
+  "p13.09": {
+    "date": "2023-06-02",
+    "tail": "N113EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 30,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p13.10": {
+    "date": "2023-06-03",
+    "tail": "N113EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 90,
+    "pic": 90,
+    "night": 18,
+    "landings": 1
+  },
+  "p13.11": {
+    "date": "2023-06-04",
+    "tail": "N113EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 2
+  },
+  "p13.12": {
+    "date": "2023-06-05",
+    "tail": "N113EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 114,
+    "pic": 114,
+    "night": null,
+    "landings": 3
+  },
+  "p14.01": {
+    "date": "2023-06-06",
+    "tail": "N114EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p14.02": {
+    "date": "2023-06-07",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 1
+  },
+  "p14.03": {
+    "date": "2023-06-08",
+    "tail": "N114EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 198,
+    "pic": 198,
+    "night": null,
+    "landings": 2
+  },
+  "p14.04": {
+    "date": "2023-06-09",
+    "tail": "N114EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 78,
+    "pic": 78,
+    "night": 18,
+    "landings": 3
+  },
+  "p14.05": {
+    "date": "2023-06-10",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 138,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p14.06": {
+    "date": "2023-06-11",
+    "tail": "N114EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 42,
+    "pic": 42,
+    "night": null,
+    "landings": 1
+  },
+  "p14.07": {
+    "date": "2023-06-12",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 120,
+    "pic": 120,
+    "night": 18,
+    "landings": 2
+  },
+  "p14.08": {
+    "date": "2023-06-13",
+    "tail": "N114EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 48,
+    "pic": 48,
+    "night": null,
+    "landings": 3
+  },
+  "p14.09": {
+    "date": "2023-06-14",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 138,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p14.10": {
+    "date": "2023-06-15",
+    "tail": "N114EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 36,
+    "pic": 36,
+    "night": 18,
+    "landings": 1
+  },
+  "p14.11": {
+    "date": "2023-06-16",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 180,
+    "pic": 180,
+    "night": null,
+    "landings": 2
+  },
+  "p14.12": {
+    "date": "2023-06-17",
+    "tail": "N114EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 3
+  },
+  "p15.01": {
+    "date": "2023-06-18",
+    "tail": "N115EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p15.02": {
+    "date": "2023-06-19",
+    "tail": "N115EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 1
+  },
+  "p15.03": {
+    "date": "2023-06-20",
+    "tail": "N115EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 2
+  },
+  "p15.04": {
+    "date": "2023-06-21",
+    "tail": "N115EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 48,
+    "pic": 48,
+    "night": 18,
+    "landings": 3
+  },
+  "p15.05": {
+    "date": "2023-06-22",
+    "tail": "N115EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 210,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p15.06": {
+    "date": "2023-06-23",
+    "tail": "N115EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 156,
+    "pic": 156,
+    "night": null,
+    "landings": 1
+  },
+  "p15.07": {
+    "date": "2023-06-24",
+    "tail": "N115EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 210,
+    "pic": 210,
+    "night": 18,
+    "landings": 2
+  },
+  "p15.08": {
+    "date": "2023-06-25",
+    "tail": "N115EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 198,
+    "pic": 198,
+    "night": null,
+    "landings": 3
+  },
+  "p15.09": {
+    "date": "2023-06-26",
+    "tail": "N115EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 204,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p15.10": {
+    "date": "2023-06-27",
+    "tail": "N115EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 102,
+    "pic": 102,
+    "night": 18,
+    "landings": 1
+  },
+  "p15.11": {
+    "date": "2023-06-28",
+    "tail": "N115EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 54,
+    "pic": 54,
+    "night": null,
+    "landings": 2
+  },
+  "p15.12": {
+    "date": "2023-06-29",
+    "tail": "N115EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p16.01": {
+    "date": "2023-06-30",
+    "tail": "N116EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 90,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p16.02": {
+    "date": "2023-07-01",
+    "tail": "N116EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 1
+  },
+  "p16.03": {
+    "date": "2023-07-02",
+    "tail": "N116EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 2
+  },
+  "p16.04": {
+    "date": "2023-07-03",
+    "tail": "N116EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 84,
+    "pic": 84,
+    "night": 18,
+    "landings": 3
+  },
+  "p16.05": {
+    "date": "2023-07-04",
+    "tail": "N116EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 222,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p16.06": {
+    "date": "2023-07-05",
+    "tail": "N116EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 90,
+    "pic": 90,
+    "night": null,
+    "landings": 1
+  },
+  "p16.07": {
+    "date": "2023-07-06",
+    "tail": "N116EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 42,
+    "pic": 42,
+    "night": 18,
+    "landings": 2
+  },
+  "p16.08": {
+    "date": "2023-07-07",
+    "tail": "N116EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 168,
+    "pic": 168,
+    "night": null,
+    "landings": 3
+  },
+  "p16.09": {
+    "date": "2023-07-08",
+    "tail": "N116EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 114,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p16.10": {
+    "date": "2023-07-09",
+    "tail": "N116EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 216,
+    "pic": 216,
+    "night": 18,
+    "landings": 1
+  },
+  "p16.11": {
+    "date": "2023-07-10",
+    "tail": "N116EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 210,
+    "pic": 210,
+    "night": null,
+    "landings": 2
+  },
+  "p16.12": {
+    "date": "2023-07-11",
+    "tail": "N116EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p17.01": {
+    "date": "2023-07-12",
+    "tail": "N117EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 108,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p17.02": {
+    "date": "2023-07-13",
+    "tail": "N117EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 1
+  },
+  "p17.03": {
+    "date": "2023-07-14",
+    "tail": "N117EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 60,
+    "pic": 60,
+    "night": null,
+    "landings": 2
+  },
+  "p17.04": {
+    "date": "2023-07-15",
+    "tail": "N117EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 174,
+    "pic": 174,
+    "night": 18,
+    "landings": 3
+  },
+  "p17.05": {
+    "date": "2023-07-16",
+    "tail": "N117EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 216,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p17.06": {
+    "date": "2023-07-17",
+    "tail": "N117EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 174,
+    "pic": 174,
+    "night": null,
+    "landings": 1
+  },
+  "p17.07": {
+    "date": "2023-07-18",
+    "tail": "N117EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 216,
+    "pic": 216,
+    "night": 18,
+    "landings": 2
+  },
+  "p17.08": {
+    "date": "2023-07-19",
+    "tail": "N117EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 120,
+    "pic": 120,
+    "night": null,
+    "landings": 3
+  },
+  "p17.09": {
+    "date": "2023-07-20",
+    "tail": "N117EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 210,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p17.10": {
+    "date": "2023-07-21",
+    "tail": "N117EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 48,
+    "pic": 48,
+    "night": 18,
+    "landings": 1
+  },
+  "p17.11": {
+    "date": "2023-07-22",
+    "tail": "N117EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 54,
+    "pic": 54,
+    "night": null,
+    "landings": 2
+  },
+  "p17.12": {
+    "date": "2023-07-23",
+    "tail": "N117EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 3
+  },
+  "p18.01": {
+    "date": "2023-07-24",
+    "tail": "N118EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 72,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p18.02": {
+    "date": "2023-07-25",
+    "tail": "N118EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 48,
+    "pic": 48,
+    "night": null,
+    "landings": 1
+  },
+  "p18.03": {
+    "date": "2023-07-26",
+    "tail": "N118EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 168,
+    "pic": 168,
+    "night": null,
+    "landings": 2
+  },
+  "p18.04": {
+    "date": "2023-07-27",
+    "tail": "N118EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 102,
+    "pic": 102,
+    "night": 18,
+    "landings": 3
+  },
+  "p18.05": {
+    "date": "2023-07-28",
+    "tail": "N118EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 216,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p18.06": {
+    "date": "2023-07-29",
+    "tail": "N118EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 1
+  },
+  "p18.07": {
+    "date": "2023-07-30",
+    "tail": "N118EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 126,
+    "pic": 126,
+    "night": 18,
+    "landings": 2
+  },
+  "p18.08": {
+    "date": "2023-07-31",
+    "tail": "N118EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 132,
+    "pic": 132,
+    "night": null,
+    "landings": 3
+  },
+  "p18.09": {
+    "date": "2023-08-01",
+    "tail": "N118EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 48,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p18.10": {
+    "date": "2023-08-02",
+    "tail": "N118EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 168,
+    "pic": 168,
+    "night": 18,
+    "landings": 1
+  },
+  "p18.11": {
+    "date": "2023-08-03",
+    "tail": "N118EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 150,
+    "pic": 150,
+    "night": null,
+    "landings": 2
+  },
+  "p18.12": {
+    "date": "2023-08-04",
+    "tail": "N118EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 96,
+    "pic": 96,
+    "night": null,
+    "landings": 3
+  },
+  "p19.01": {
+    "date": "2023-08-05",
+    "tail": "N119EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 180,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p19.02": {
+    "date": "2023-08-06",
+    "tail": "N119EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 204,
+    "pic": 204,
+    "night": null,
+    "landings": 1
+  },
+  "p19.03": {
+    "date": "2023-08-07",
+    "tail": "N119EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 192,
+    "pic": 192,
+    "night": null,
+    "landings": 2
+  },
+  "p19.04": {
+    "date": "2023-08-08",
+    "tail": "N119EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 96,
+    "pic": 96,
+    "night": 18,
+    "landings": 3
+  },
+  "p19.05": {
+    "date": "2023-08-09",
+    "tail": "N119EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 186,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p19.06": {
+    "date": "2023-08-10",
+    "tail": "N119EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 180,
+    "pic": 180,
+    "night": null,
+    "landings": 1
+  },
+  "p19.07": {
+    "date": "2023-08-11",
+    "tail": "N119EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 2
+  },
+  "p19.08": {
+    "date": "2023-08-12",
+    "tail": "N119EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p19.09": {
+    "date": "2023-08-13",
+    "tail": "N119EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 138,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p19.10": {
+    "date": "2023-08-14",
+    "tail": "N119EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 204,
+    "pic": 204,
+    "night": 18,
+    "landings": 1
+  },
+  "p19.11": {
+    "date": "2023-08-15",
+    "tail": "N119EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 186,
+    "pic": 186,
+    "night": null,
+    "landings": 2
+  },
+  "p19.12": {
+    "date": "2023-08-16",
+    "tail": "N119EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 84,
+    "pic": 84,
+    "night": null,
+    "landings": 3
+  },
+  "p20.01": {
+    "date": "2023-08-17",
+    "tail": "N120EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 96,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p20.02": {
+    "date": "2023-08-18",
+    "tail": "N120EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 132,
+    "pic": 132,
+    "night": null,
+    "landings": 1
+  },
+  "p20.03": {
+    "date": "2023-08-19",
+    "tail": "N120EX",
+    "from": "KPDX",
+    "to": "KSFO",
+    "total": 204,
+    "pic": 204,
+    "night": null,
+    "landings": 2
+  },
+  "p20.04": {
+    "date": "2023-08-20",
+    "tail": "N120EX",
+    "from": "KOAK",
+    "to": "KPDX",
+    "total": 156,
+    "pic": 156,
+    "night": 18,
+    "landings": 3
+  },
+  "p20.05": {
+    "date": "2023-08-21",
+    "tail": "N120EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 198,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p20.06": {
+    "date": "2023-08-22",
+    "tail": "N120EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 180,
+    "pic": 180,
+    "night": null,
+    "landings": 1
+  },
+  "p20.07": {
+    "date": "2023-08-23",
+    "tail": "N120EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 2
+  },
+  "p20.08": {
+    "date": "2023-08-24",
+    "tail": "N120EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 3
+  },
+  "p20.09": {
+    "date": "2023-08-25",
+    "tail": "N120EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 186,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p20.10": {
+    "date": "2023-08-26",
+    "tail": "N120EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 108,
+    "pic": 108,
+    "night": 18,
+    "landings": 1
+  },
+  "p20.11": {
+    "date": "2023-08-27",
+    "tail": "N120EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 96,
+    "pic": 96,
+    "night": null,
+    "landings": 2
+  },
+  "p20.12": {
+    "date": "2023-08-28",
+    "tail": "N120EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 210,
+    "pic": 210,
+    "night": null,
+    "landings": 3
+  },
+  "p21.01": {
+    "date": "2023-08-29",
+    "tail": "N121EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 162,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p21.02": {
+    "date": "2023-08-30",
+    "tail": "N121EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 66,
+    "pic": 66,
+    "night": null,
+    "landings": 1
+  },
+  "p21.03": {
+    "date": "2023-08-31",
+    "tail": "N121EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 102,
+    "pic": 102,
+    "night": null,
+    "landings": 2
+  },
+  "p21.04": {
+    "date": "2023-09-01",
+    "tail": "N121EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 102,
+    "pic": 102,
+    "night": 18,
+    "landings": 3
+  },
+  "p21.05": {
+    "date": "2023-09-02",
+    "tail": "N121EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 72,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p21.06": {
+    "date": "2023-09-03",
+    "tail": "N121EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 78,
+    "pic": 78,
+    "night": null,
+    "landings": 1
+  },
+  "p21.07": {
+    "date": "2023-09-04",
+    "tail": "N121EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 30,
+    "pic": 30,
+    "night": 18,
+    "landings": 2
+  },
+  "p21.08": {
+    "date": "2023-09-05",
+    "tail": "N121EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 210,
+    "pic": 210,
+    "night": null,
+    "landings": 3
+  },
+  "p21.09": {
+    "date": "2023-09-06",
+    "tail": "N121EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 210,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p21.10": {
+    "date": "2023-09-07",
+    "tail": "N121EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": 18,
+    "landings": 1
+  },
+  "p21.11": {
+    "date": "2023-09-08",
+    "tail": "N121EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 2
+  },
+  "p21.12": {
+    "date": "2023-09-09",
+    "tail": "N121EX",
+    "from": "KOAK",
+    "to": "KSEA",
+    "total": 204,
+    "pic": 204,
+    "night": null,
+    "landings": 3
+  },
+  "p22.01": {
+    "date": "2023-09-10",
+    "tail": "N122EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 42,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p22.02": {
+    "date": "2023-09-11",
+    "tail": "N122EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 180,
+    "pic": 180,
+    "night": null,
+    "landings": 1
+  },
+  "p22.03": {
+    "date": "2023-09-12",
+    "tail": "N122EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 126,
+    "pic": 126,
+    "night": null,
+    "landings": 2
+  },
+  "p22.04": {
+    "date": "2023-09-13",
+    "tail": "N122EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 210,
+    "pic": 210,
+    "night": 18,
+    "landings": 3
+  },
+  "p22.05": {
+    "date": "2023-09-14",
+    "tail": "N122EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 78,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p22.06": {
+    "date": "2023-09-15",
+    "tail": "N122EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 96,
+    "pic": 96,
+    "night": null,
+    "landings": 1
+  },
+  "p22.07": {
+    "date": "2023-09-16",
+    "tail": "N122EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 114,
+    "pic": 114,
+    "night": 18,
+    "landings": 2
+  },
+  "p22.08": {
+    "date": "2023-09-17",
+    "tail": "N122EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 60,
+    "pic": 60,
+    "night": null,
+    "landings": 3
+  },
+  "p22.09": {
+    "date": "2023-09-18",
+    "tail": "N122EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 66,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p22.10": {
+    "date": "2023-09-19",
+    "tail": "N122EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 156,
+    "pic": 156,
+    "night": 18,
+    "landings": 1
+  },
+  "p22.11": {
+    "date": "2023-09-20",
+    "tail": "N122EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 156,
+    "pic": 156,
+    "night": null,
+    "landings": 2
+  },
+  "p22.12": {
+    "date": "2023-09-21",
+    "tail": "N122EX",
+    "from": "KSEA",
+    "to": "KSFO",
+    "total": 108,
+    "pic": 108,
+    "night": null,
+    "landings": 3
+  },
+  "p23.01": {
+    "date": "2023-09-22",
+    "tail": "N123EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 66,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p23.02": {
+    "date": "2023-09-23",
+    "tail": "N123EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 186,
+    "pic": 186,
+    "night": null,
+    "landings": 1
+  },
+  "p23.03": {
+    "date": "2023-09-24",
+    "tail": "N123EX",
+    "from": "KBFI",
+    "to": "KSEA",
+    "total": 72,
+    "pic": 72,
+    "night": null,
+    "landings": 2
+  },
+  "p23.04": {
+    "date": "2023-09-25",
+    "tail": "N123EX",
+    "from": "KSFO",
+    "to": "KBFI",
+    "total": 54,
+    "pic": 54,
+    "night": 18,
+    "landings": 3
+  },
+  "p23.05": {
+    "date": "2023-09-26",
+    "tail": "N123EX",
+    "from": "KSEA",
+    "to": "KOAK",
+    "total": 90,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p23.06": {
+    "date": "2023-09-27",
+    "tail": "N123EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 72,
+    "pic": 72,
+    "night": null,
+    "landings": 1
+  },
+  "p23.07": {
+    "date": "2023-09-28",
+    "tail": "N123EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 48,
+    "pic": 48,
+    "night": 18,
+    "landings": 2
+  },
+  "p23.08": {
+    "date": "2023-09-29",
+    "tail": "N123EX",
+    "from": "KSFO",
+    "to": "KOAK",
+    "total": 138,
+    "pic": 138,
+    "night": null,
+    "landings": 3
+  },
+  "p23.09": {
+    "date": "2023-09-30",
+    "tail": "N123EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 72,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p23.10": {
+    "date": "2023-10-01",
+    "tail": "N123EX",
+    "from": "KSFO",
+    "to": "KPDX",
+    "total": 138,
+    "pic": 138,
+    "night": 18,
+    "landings": 1
+  },
+  "p23.11": {
+    "date": "2023-10-02",
+    "tail": "N123EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 60,
+    "pic": 60,
+    "night": null,
+    "landings": 2
+  },
+  "p23.12": {
+    "date": "2023-10-03",
+    "tail": "N123EX",
+    "from": "KBFI",
+    "to": "KPDX",
+    "total": 222,
+    "pic": 222,
+    "night": null,
+    "landings": 3
+  },
+  "p24.01": {
+    "date": "2023-10-04",
+    "tail": "N124EX",
+    "from": "KSEA",
+    "to": "KBFI",
+    "total": 72,
+    "pic": null,
+    "night": 18,
+    "landings": 0
+  },
+  "p24.02": {
+    "date": "2023-10-05",
+    "tail": "N124EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 162,
+    "pic": 162,
+    "night": null,
+    "landings": 1
+  },
+  "p24.03": {
+    "date": "2023-10-06",
+    "tail": "N124EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 186,
+    "pic": 186,
+    "night": null,
+    "landings": 2
+  },
+  "p24.04": {
+    "date": "2023-10-07",
+    "tail": "N124EX",
+    "from": "KPDX",
+    "to": "KBFI",
+    "total": 66,
+    "pic": 66,
+    "night": 18,
+    "landings": 3
+  },
+  "p24.05": {
+    "date": "2023-10-08",
+    "tail": "N124EX",
+    "from": "KBFI",
+    "to": "KSFO",
+    "total": 90,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p24.06": {
+    "date": "2023-10-09",
+    "tail": "N124EX",
+    "from": "KOAK",
+    "to": "KSFO",
+    "total": 108,
+    "pic": 108,
+    "night": null,
+    "landings": 1
+  },
+  "p24.07": {
+    "date": "2023-10-10",
+    "tail": "N124EX",
+    "from": "KBFI",
+    "to": "KOAK",
+    "total": 54,
+    "pic": 54,
+    "night": 18,
+    "landings": 2
+  },
+  "p24.08": {
+    "date": "2023-10-11",
+    "tail": "N124EX",
+    "from": "KPDX",
+    "to": "KSEA",
+    "total": 216,
+    "pic": 216,
+    "night": null,
+    "landings": 3
+  },
+  "p24.09": {
+    "date": "2023-10-12",
+    "tail": "N124EX",
+    "from": "KOAK",
+    "to": "KBFI",
+    "total": 30,
+    "pic": null,
+    "night": null,
+    "landings": 0
+  },
+  "p24.10": {
+    "date": "2023-10-13",
+    "tail": "N124EX",
+    "from": "KPDX",
+    "to": "KOAK",
+    "total": 210,
+    "pic": 210,
+    "night": 18,
+    "landings": 1
+  },
+  "p24.11": {
+    "date": "2023-10-14",
+    "tail": "N124EX",
+    "from": "KSEA",
+    "to": "KPDX",
+    "total": 162,
+    "pic": 162,
+    "night": null,
+    "landings": 2
+  },
+  "p24.12": {
+    "date": "2023-10-15",
+    "tail": "N124EX",
+    "from": "KSFO",
+    "to": "KSEA",
+    "total": 132,
+    "pic": 132,
+    "night": null,
+    "landings": 3
+  }
+}
